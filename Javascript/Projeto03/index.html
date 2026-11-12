@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Salário Mínimo x Inflação IPCA</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="cabecalho">
+            <h1>Salário Mínimo x Inflação</h1>
+
+            <p>
+                Compare a evolução do salário mínimo brasileiro
+                com a inflação medida pelo IPCA entre 2010 e 2020.
+            </p>
+        </header>
+
+        <section class="menu">
+
+            <h2>Escolha uma das alternativas:</h2>
+
+            <div class="botoes">
+
+                <button id="btnSalarios">
+                    1 - Listar salários mínimos
+                </button>
+
+                <button id="btnIpca">
+                    2 - Listar índice IPCA
+                </button>
+
+                <button id="btnComparacao">
+                    3 - Comparar salário e inflação
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="resultado" aria-live="polite">
+
+            <h2 id="tituloResultado">
+                Bem-vindo!
+            </h2>
+
+            <p id="mensagem">
+                Escolha uma das opções acima para visualizar os dados.
+            </p>
+
+            <div id="conteudoResultado"></div>
+
+        </section>
+
+        <footer>
+            <p>Projeto de JavaScript - Salário Mínimo x IPCA</p>
+            <p>Dados referentes ao período de 2010 a 2020.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>

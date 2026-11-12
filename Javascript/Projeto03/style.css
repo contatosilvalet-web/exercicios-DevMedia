@@ -1,0 +1,187 @@
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eaf0f5;
+    color: #263746;
+    min-height: 100vh;
+    padding: 30px 16px;
+}
+
+/* Container principal */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    background-color: #20546b;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.cabecalho h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.cabecalho p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Menu */
+.menu {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.menu h2 {
+    margin-bottom: 20px;
+    font-size: 21px;
+}
+
+.botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+button {
+    flex: 1;
+    min-width: 200px;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #20546b;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+button:hover {
+    background-color: #153c50;
+    transform: translateY(-2px);
+}
+
+button:focus-visible {
+    outline: 3px solid #e5a72f;
+    outline-offset: 3px;
+}
+
+/* Área de resultados */
+.resultado {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    min-height: 180px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    overflow-x: auto;
+}
+
+.resultado h2 {
+    color: #20546b;
+    margin-bottom: 15px;
+}
+
+.resultado p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Tabelas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    min-width: 450px;
+}
+
+th,
+td {
+    padding: 13px;
+    text-align: left;
+    border-bottom: 1px solid #e1e7ec;
+}
+
+th {
+    background-color: #20546b;
+    color: white;
+}
+
+tbody tr:hover {
+    background-color: #f0f5f8;
+}
+
+/* Destaques */
+.positivo {
+    color: #187747;
+    font-weight: bold;
+}
+
+.negativo {
+    color: #b42318;
+    font-weight: bold;
+}
+
+.resumo {
+    background-color: #edf4f7;
+    padding: 18px;
+    border-radius: 8px;
+    margin-top: 20px;
+    line-height: 1.8;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 25px 10px;
+    color: #667785;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    .cabecalho {
+        padding: 30px 15px;
+    }
+
+    .cabecalho h1 {
+        font-size: 25px;
+    }
+
+    .menu,
+    .resultado {
+        padding: 18px;
+    }
+
+    .botoes {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+
+}
